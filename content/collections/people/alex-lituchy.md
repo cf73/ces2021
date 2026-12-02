@@ -12,7 +12,7 @@ education:
     enabled: true
 email: AlexL@Cambridge-Ellis.org
 bio: 'I am passionate about Reggio and doing antiracist and anti-bias work in the classroom! I received my bachelor’s degree in Early Childhood Education and Child Studies at Lesley University, which specializes in the Reggio teaching method. I have been teaching at Reggio preschools since 2018 and am excited to move to the toddler age. In my free time, I enjoy singing in a choir, playing board games, and reading. I’m a foodie, and I like to travel and go to comedy and improv shows.'
-photo: alex-l-1790089807.jpg
+photo: 'alex-lituchy,-2026.jpg'
 role:
   - teacher
 programs:
@@ -20,6 +20,6 @@ programs:
 classrooms:
   - 9f3c379b-1411-420e-a43b-8370437954d0
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790105776
+updated_at: 1796223969
 joined_ces: '2026-09-02'
 ---
