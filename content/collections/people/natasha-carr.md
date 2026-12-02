@@ -19,7 +19,7 @@ programs:
 classrooms:
   - a289ada5-75ed-4478-a0ac-457b827c8850
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790085237
-photo: natasha-head-shot.jpg
+updated_at: 1796224071
+photo: 'natasha-carr,-2026.jpg'
 joined_ces: '2021-06-21'
 ---
