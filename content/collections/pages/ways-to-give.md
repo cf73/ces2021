@@ -44,7 +44,7 @@ add_content:
         content:
           -
             type: text
-            text: 'To learn more about the work of our Community Builders, reach the committee chair Jess Tangren at pta@cambridge-ellis.org'
+            text: 'To learn more about the work of our Community Builders, reach the committee chair at pta@cambridge-ellis.org'
       -
         type: paragraph
         content:
@@ -59,7 +59,7 @@ add_content:
         content:
           -
             type: text
-            text: 'To learn more about the work of our Board Committees, reach out to the Board Co-Chairs Hilary Rasmussen and Rahul Khara at cochairs@cambridge-ellis.org.'
+            text: 'To learn more about the work of our Board Committees, reach out to the Board Co-Chairs at cochairs@cambridge-ellis.org.'
       -
         type: paragraph
         content:
@@ -209,7 +209,7 @@ add_content:
     enabled: true
 parent: 6d48eb1a-4eb4-48b0-a408-df269842f815
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1728659429
+updated_at: 1796925743
 include: true
 main_image: IMG_2515.jpg
 ---
