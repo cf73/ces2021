@@ -12,13 +12,13 @@ add_content:
         content:
           -
             type: text
-            text: 'Welcome to the Cambridge-Ellis School! I am excited to introduce you to our wonderful faculty and staff and unique programs, as well as provide you with information about the admissions process.'
+            text: 'Welcome to the Cambridge-Ellis School! We are excited to introduce you to our wonderful faculty and staff and unique programs, as well as provide you with information about the admissions process.'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Cambridge-Ellis is an independent, non-profit school that has provided an open, caring early learning environment for over three decades. Our school’s goals and values are summed up in our mission statement:'
+            text: 'Cambridge-Ellis is an independent, non-profit school that has provided an open, caring early learning environment for over four decades. Our school’s goals and values are summed up in our mission statement:'
       -
         type: blockquote
         content:
@@ -36,24 +36,24 @@ add_content:
         content:
           -
             type: text
-            text: 'I encourage you to schedule a visit to our school to experience the warm atmosphere of our classroom communities and watch our children and teachers at work. You’ll see children excited about learning: They might be exploring the simple machines through an emergent curriculum that builds confidence and expertise, while gaining exposure to everything from art and science to early literacy skills along the way. They could be expressing themselves through dance and fine arts in Arts Adventure, working on a special cooking project, or absorbing a new language in our unique immersion programs. Each classroom has its own distinct character, thanks to our charming, light-filled historic building. And as all caregivers of young children know, outdoor play and a connection with nature are key to optimal development. We benefit from two beautiful outdoor spaces designed with children’s creative spirits in mind.'
+            text: 'I hope you will visit our school so you can experience the joyful classroom communities and watch our children and teachers at work. You’ll find kiddos excited about learning: They might be exploring the simple machines through an emergent curriculum that builds confidence and expertise, while gaining exposure to everything from art and science to early literacy skills along the way. They could be expressing themselves through dance and fine arts in Arts Adventure, working on a special cooking project, or absorbing language and culture authentically in our unique immersion programs. Each classroom has its own distinct "flavor", thanks to our charming, light-filled historic building. And as all caregivers of young children know, outdoor play and a connection with nature are key to optimal development. We benefit from two beautiful outdoor spaces designed with children’s creative spirits in mind.'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'As you explore the website, you will find a wealth of information about the school: the annual calendar, information about upcoming school and community events, faculty profiles, classroom details, admissions materials, and more!'
+            text: 'As you explore the website, you will find a wealth of information about the school: Our community values and philosophy of learning, information about upcoming school and community events, faculty profiles, classroom details, admissions materials, and more!'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Thank you for your interest in Cambridge-Ellis School. We look forward to meeting you!'
+            text: 'Thank you for your interest in Cambridge-Ellis School! This space is a second home to so many of us and we hope it comes to feel th We look forward to meeting you!'
       -
         type: paragraph
     type: text
     enabled: true
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790100072
+updated_at: 1796998938
 main_image: director.jpg
 ---
