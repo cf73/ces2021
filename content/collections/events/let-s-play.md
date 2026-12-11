@@ -1,6 +1,5 @@
 ---
 id: da8ac21d-cd3b-4fb2-8351-0b7dbb0b9509
-published: false
 blueprint: events
 title: "Let's Play!"
 event_date: '2026-01-14'
