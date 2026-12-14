@@ -42,18 +42,18 @@ add_content:
         content:
           -
             type: text
-            text: 'As you explore the website, you will find a wealth of information about the school: Our community values and philosophy of learning, information about upcoming school and community events, faculty profiles, classroom details, admissions materials, and more!'
+            text: 'As you explore the website, you will find a wealth of information about CES: Our school values and philosophy of learning, information about upcoming school and community events, faculty profiles, classroom details, admissions materials, and more!'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Thank you for your interest in Cambridge-Ellis School! This space is a second home to so many of us and we hope it comes to feel th We look forward to meeting you!'
+            text: "Thank you for your interest in Cambridge-Ellis School! This space is a second home to so many of us, and we hope it comes to feel that way to you as well! We can't wait to meet you!"
       -
         type: paragraph
     type: text
     enabled: true
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1796998938
+updated_at: 1797261132
 main_image: director.jpg
 ---
