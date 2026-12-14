@@ -4,7 +4,7 @@ blueprint: flexible_content_page
 title: 'CES Block Party'
 template: flexpage
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1797256988
+updated_at: 1797257001
 add_content:
   -
     id: rKTGfMz5
