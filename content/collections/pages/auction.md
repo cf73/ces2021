@@ -4,7 +4,7 @@ blueprint: flexible_content_page
 title: 'CES Block Party'
 template: flexpage
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790110385
+updated_at: 1797256988
 add_content:
   -
     id: rKTGfMz5
@@ -50,5 +50,5 @@ add_content:
             text: ', our Director of Development.'
     type: text
     enabled: true
-main_image: 20200110_092446-1635524345.jpg
+main_image: social-media-pic---b-roll.jpg
 ---
