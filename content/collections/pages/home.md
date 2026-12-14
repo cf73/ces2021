@@ -4,7 +4,7 @@ blueprint: home
 title: Home
 template: home
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1796999947
+updated_at: 1797257497
 hero:
   - xcooking.jpg
   - Xcoolkids.jpg
@@ -16,7 +16,7 @@ intro: "We are a small, non-profit preschool located in the heart of Cambridge. 
 slideshow:
   -
     id: Wueocp0N
-    image: img_4205.jpg
+    image: img_5687-1797257477.JPG
     happy_verb: 'We Play'
     type: image
     enabled: true
