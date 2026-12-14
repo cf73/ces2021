@@ -14,11 +14,11 @@ classrooms:
   - 7c58e147-8daa-4bf1-9ef4-0c2d74ac028f
 parent: 261c91f6-648b-409b-8457-02a740156d6a
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790100477
+updated_at: 1797256513
 program_image: day-prog.jpg
 short_description: 'Play-based, emergent learning is at the heart of our Day Program. We serve toddlers and preschool age children in seven classrooms that are grouped according to age and development.'
 slideshow:
-  - IMG_7782_Original.JPG
+  - img_6979_original.jpg
   - IMG_0971-1636028441.jpg
   - day-program.jpg
   - img_9520-1790100426.jpg
