@@ -4,7 +4,7 @@ blueprint: flexible_content_page
 title: History
 template: flexpage
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1788887292
+updated_at: 1797261447
 add_content:
   -
     id: vcCKJ1eO
@@ -137,6 +137,25 @@ add_content:
           -
             type: text
             text: "Cambridge-Ellis School celebrates it's 40th Anniversary!"
+    type: text
+    enabled: true
+  -
+    id: mxney60b
+    text:
+      -
+        type: heading
+        attrs:
+          level: 3
+        content:
+          -
+            type: text
+            text: '2025 | Introducing School-Age Programming'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'For the first time in our 45 year history, our school now offers programming for school-age children (grades 1 through grades 4) in our after-school language immersion program. In 2025, we piloted a hugely successful school-age Mandarin class. In 2027, we anticipate adding Spanish and French programming. '
     type: text
     enabled: true
 main_image: IMG_3250.jpg
