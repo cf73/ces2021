@@ -33,9 +33,10 @@ programs_offered:
     enabled: true
 parent: 261c91f6-648b-409b-8457-02a740156d6a
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790101315
+updated_at: 1797256742
 slideshow:
   - summer-1790101120.jpg
   - IMG_4064.JPG
   - img_5573.jpg
+  - enrichment.jpg
 ---
