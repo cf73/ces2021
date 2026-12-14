@@ -185,6 +185,6 @@ add_content:
     enabled: true
 parent: 6d48eb1a-4eb4-48b0-a408-df269842f815
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1728659509
-main_image: website-1635524536.jpg
+updated_at: 1797256761
+main_image: img_6035_original.jpg
 ---
