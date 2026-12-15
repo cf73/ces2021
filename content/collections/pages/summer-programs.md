@@ -1,5 +1,6 @@
 ---
 id: 21904ad8-20a4-4672-a6eb-51204901e0e7
+published: false
 blueprint: programsumbrellasummer
 template: programsumbrellasummer
 title: 'Summer Programs'
@@ -12,16 +13,16 @@ description: |-
 sessions:
   -
     id: v9xeLPP5
-    session_title: 'Summer 2026'
-    session_dates: 'June 22nd – July 17th (We are closed Friday July 3rd)'
+    session_title: 'Summer 2027'
+    session_dates: 'June 21st – July 16th (We are closed Monday July 5th)'
     programs_in_this_session:
       -
         id: voiW3WLF
-        half_day_time_and_price: '8:30 - 12pm, $2400'
-        full_day_time_and_price: '8:30 - 4pm, $2750'
+        half_day_time_and_price: '8:30 - 12pm, $2500'
+        full_day_time_and_price: '8:30 - 4pm, $2900'
         type: program
         enabled: true
-        extended_day_time_and_price: '8:30 - 5pm, $3150'
+        extended_day_time_and_price: '8:30 - 5pm, $3350'
     type: session
     enabled: true
 important_notes:
@@ -79,7 +80,7 @@ important_notes:
                 text: 'A deposit is required to complete your registration. Your deposit amount is shown in the “Payment Plan(s)” section at checkout. The remainder of the balance must be paid by April 15. If you need to withdraw or cancel completely, you may inform us by April 1st to be refunded.'
 parent: 261c91f6-648b-409b-8457-02a740156d6a
 updated_by: 1179db75-8eeb-4bad-8e60-d5005aef7ef8
-updated_at: 1790110218
+updated_at: 1797367233
 main_image: IMG_9044.jpg
 short_description: |-
   In June and July, our English and Language Immersion programs drive our enriching and joyful summer program. Our playgrounds are transformed into outdoor classrooms with water play, art experiences, building materials, books and mud kitchens.
